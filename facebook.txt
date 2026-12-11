@@ -1,16 +1,3 @@
-# Title: Tiktok Block List
-# Description: TikTok domains
-# Homepage: https://github.com/blocklistproject/Lists
-# License: MIT
-# Last modified: 2026-07-06 00:40:32 UTC
-# Format: hosts
-# Entries: 3,725
-# URL: 
-#
-# This list is maintained by The Block List Project
-# https://github.com/blocklistproject/Lists
-#
-
 0pbxmo-useast2a.xzcs3zlph.com
 0pbxmo-useast2a.xzcs3zlph.com.edgesuite.net
 0pbxmo.xzcs3zlph.com
